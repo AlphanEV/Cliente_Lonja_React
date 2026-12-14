@@ -1,0 +1,151 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f3f5f9;
+  color: #263238;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.contenedor-grid {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: #111827;
+  color: #e5e7eb;
+  padding: 20px 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: #9ca3af;
+}
+
+.navegacion a {
+  display: block;
+  padding: 10px 12px;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.navegacion a:hover {
+  background: #1f2937;
+}
+
+.usuario-box {
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid #374151;
+}
+
+.barra {
+  background: #1f2937;
+  color: #f9fafb;
+  padding: 14px 24px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.barra h1 {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.contenido-principal {
+  padding: 24px 28px;
+}
+
+.formulario {
+  max-width: 540px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 22px 24px;
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+}
+
+.campo {
+  margin-bottom: 14px;
+}
+
+.campo label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #f9fafb;
+}
+
+input:focus,
+select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 1px rgba(59, 130, 246, .3);
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  border: none;
+  margin-right: 6px;
+}
+
+.btn-azul { background: #2563eb; }
+.btn-verde { background: #16a34a; }
+.btn-rojo { background: #dc2626; }
+.btn-gris { background: #6b7280; }
+
+.btn:hover {
+  opacity: .9;
+}
+
+.listado li,
+.listado-clientes li {
+  background: white;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.04);
+}
+
+.listado li.oculto {
+  opacity: .6;
+  border-style: dashed;
+}
+
+.badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: .75rem;
+}
+
+.badge-rojo {
+  background: #fee2e2;
+  color: #b91c1c;
+}
